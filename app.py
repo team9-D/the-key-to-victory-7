@@ -7,7 +7,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 @app.route('/')
 def home():
-    return send_file(BASE_DIR / 'index.html', mimetype='text/html')
+    return send_file(BASE_DIR / 'templates' / 'index.html', mimetype='text/html')
 
 
 @app.route('/cover-art.png')
